@@ -1,0 +1,19 @@
+### Example user template template
+### Example user template
+
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
+
+# Personal configuration and application records
+/boss_adb.json
+/求职偏好.md
+/投递记录.md
+/boss_apply_attempts.jsonl
+
+# Python cache and local temporary files
+__pycache__/
+*.pyc
+/.tmp/

@@ -1,0 +1,15 @@
+{
+  "message": "您好，我对贵公司的岗位比较感兴趣，希望有机会进一步沟通，谢谢！",
+  "list_swipe": {
+    "start_ratio": 0.86,
+    "end_ratio": 0.20
+  },
+  "detail_swipe": {
+    "start_ratio": 0.75,
+    "end_ratio": 0.20
+  },
+  "detail_more_scan": {
+    "bottom_offset_px": 30,
+    "step_px": 120
+  }
+}
